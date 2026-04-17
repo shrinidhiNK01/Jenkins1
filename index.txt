@@ -1,0 +1,35 @@
+An Open source Automation Server 
+Automate tasks like building, testing, deploying
+Automating CI CD Pipeline
+CI:- Automatically merge ,test,validate code changes
+CD:- Automatically deploy the latest working version of ur app
+Jenkins setup pipelin for both CI and CD
+
+
+jdk 21 version download
+jenkins download => Windows ->enter username and password-> test credential, search=> Local Security Policy=>local policies=> User rights Assignments =>log on as a service =>add user as a group =>paste the username =>apply=>ok =>reinstall the jenkins again, same above steps 
+
+chrome => localhost:8080 =>copy paste that c url in mypc =>it will give password in notepad , enter that password in administrator password section => continue =>install suggested plugins=>
+
+Jenkins job:- a task that jenkins will run , that build code, test it, run scripts, deploy an app,
+It is a to-do task for jenkins like run these steps in order 
+
+Every jenkins job has its own workspace = a folder on ur system
+it stores temporary files, source code, build outputs, 
+we can view it by clicking :job->workspace 
+build history shows all past runs(susccessfull or failed)
+u can click on my build to see its output ,logs,artifacts 
+
+jenkins->new item->pipelines/Freestyle project
+->add build step->execute windows batch commond ->write anything and save =>Build now (it is a Manual Trigger)->changes->console output  =
+
+Plugins:- add,remove,disable,enalble that extend the functionalitites of jenkins  
+git plugin has to be installed , plugin->installed plugin 
+
+step1:- make a file in github
+step2:- make a jenkin job, configure:- source code management :- git , paste tyhe github url, branch:- main,
+Triggers:- github hook trigger for GITScm polling
+build steps:- add build step:- execute windows batch commond 
+
+step3:- Install ngrok(reverse proxy tool, that makes secure public urls , to expose local development servers to internet), it brings localhost jenkins to internet :- choco install ngrok
+
